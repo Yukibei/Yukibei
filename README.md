@@ -56,7 +56,9 @@
 
 用 Gate、Critic、Debate / Judge、Planner 组成反馈闭环，配合 Qdrant、Neo4j、PostgreSQL、Redis 与 FastAPI / React 工作台。
 
-**阶段性小样本 RAG 评测（overall）：**完整系统 `0.6900` · 去除检索 `0.5467` · 单 Agent `0.2000`
+**[小样本 RAG 评测（overall）](https://github.com/Yukibei/reflexlearn/blob/main/docs/评测与复现.md)**
+
+完整系统 `0.6900` · 去除检索 `0.5467` · 单 Agent `0.2000`
 
 </td>
 <td width="50%" valign="top">
@@ -67,7 +69,9 @@
 
 负责全栈、算法工程、任务状态、权限、幂等和 Docker / Nginx 部署。
 
-**ReID：**mAP `91.61%` · Rank-1 `94.40%` · 特征提取约 `35 ms`
+**球员重识别（ReID）**
+
+mAP `91.61%` · Rank-1 `94.40%` · 特征提取约 `35 ms`
 
 </td>
 </tr>
