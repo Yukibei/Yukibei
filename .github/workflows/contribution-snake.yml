@@ -27,8 +27,8 @@ jobs:
         with:
           github_user_name: Yukibei
           outputs: |
-            assets/github-snake.gif?color_snake=%232F8F78&color_dots=%23EBEDF0,%23F7D6C5,%23F2AC84,%23E87D50,%23C94A2F&color_background=%23ffffff
-            assets/github-snake-dark.gif?color_snake=%2339D5A3&color_dots=%23161b22,%233f2a24,%238d4b31,%23d97a43,%23f5b35f&color_background=%230d1117
+            assets/github-snake.gif?palette=github&color_snake=%23F4C542&color_background=%23ffffff
+            assets/github-snake-dark.gif?palette=github-dark&color_snake=%23FFD43B&color_background=%230d1117
 
       - name: Publish updated animation
         run: |
