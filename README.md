@@ -100,5 +100,7 @@
 
 </details>
 
+<p align="center"><a href="https://buymeacoffee.com/yilinyuki8d"><strong>☕ 请我喝杯咖啡</strong></a></p>
+
 <p align="center"><sub>技术图标来自 <a href="https://github.com/tandpfun/skill-icons">Skill Icons</a>，按 MIT 许可使用。</sub></p>
 <p align="center"><sub>郑州大学西亚斯国际学院 · 计算机科学与技术 · 2027 届</sub></p>
