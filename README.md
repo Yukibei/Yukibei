@@ -25,26 +25,7 @@
 
 ---
 
-## 技术档案
-
-| 方向 | 关注的问题 | 常用技术 |
-| --- | --- | --- |
-| Agent 工程 | 工具调用、长任务、记忆、反思、评测与失败恢复 | Python、FastAPI、LangGraph、Pydantic、MCP |
-| Context Engineering | 目标、约束、决策、历史摘要和产物索引的按需组织 | Token Budget、Skills、状态机、Trace |
-| RAG 与知识治理 | Parent-Child Chunking、混合检索、重排、权限过滤、证据回填 | BM25、Dense Retrieval、RRF、Cross-Encoder |
-| Java 后端 | 业务建模、接口契约、RBAC、订单积分、异步任务与一致性 | Java、Spring Boot、MyBatis、MySQL、Redis |
-| 产品与交付 | 工作台、流式交互、管理端、日志、部署和 CI | React、Next.js、Vue、TypeScript、Docker、Nginx |
-
-## 经历摘要
-
-| 时间 | 经历 | 关键词 |
-| --- | --- | --- |
-| 2026.06 - 至今 | 科大讯飞 · 星火企业军团 | AStudio 桌面 Agent、长任务上下文与执行状态、Skills、子任务协作；内测修复关键 Bug 10+ 个 |
-| 2026.03 - 2026.06 | 科大讯飞 · 教育 BG | 智学云、知识治理、RAG、权限过滤、Queue + Worker |
-| 2025.10 - 2026.02 | 小红书 · 数据库部 · 关系型数据库组 | omini、SQL 评审、TiDB AST、资源预测、业务记忆 |
-| 2025.07 - 2025.09 | 上海东联智通 | ERP/OA AI 助手、Tool Registry、RBAC / ABAC、动态 Few-shot |
-
-## 项目与结果
+## 代表项目
 
 <table>
 <tr>
@@ -103,7 +84,33 @@ mAP `91.61%` · Rank-1 `94.40%` · 特征提取约 `35 ms`
 | [Celery](https://github.com/celery/celery) | 修复 Canvas 签名深拷贝缺陷，隔离回调状态和任务 ID，同时保留惰性参数及共享引用语义。 |
 | [Open Code Review](https://github.com/alibaba/open-code-review) | 修复 `ocr config set` 超时配置无法持久化，并补齐边界校验和回归测试。 |
 
-## 我的 AI Coding 方法
+<details>
+<summary>技术栈与经历</summary>
+
+### 技术档案
+
+| 方向 | 关注的问题 | 常用技术 |
+| --- | --- | --- |
+| Agent 工程 | 工具调用、长任务、记忆、反思、评测与失败恢复 | Python、FastAPI、LangGraph、Pydantic、MCP |
+| Context Engineering | 目标、约束、决策、历史摘要和产物索引的按需组织 | Token Budget、Skills、状态机、Trace |
+| RAG 与知识治理 | Parent-Child Chunking、混合检索、重排、权限过滤、证据回填 | BM25、Dense Retrieval、RRF、Cross-Encoder |
+| Java 后端 | 业务建模、接口契约、RBAC、订单积分、异步任务与一致性 | Java、Spring Boot、MyBatis、MySQL、Redis |
+| 产品与交付 | 工作台、流式交互、管理端、日志、部署和 CI | React、Next.js、Vue、TypeScript、Docker、Nginx |
+
+### 经历摘要
+
+| 时间 | 经历 | 关键词 |
+| --- | --- | --- |
+| 2026.06 - 至今 | 科大讯飞 · 星火企业军团 | AStudio 桌面 Agent、长任务上下文与执行状态、Skills、子任务协作；内测修复关键 Bug 10+ 个 |
+| 2026.03 - 2026.06 | 科大讯飞 · 教育 BG | 智学云、知识治理、RAG、权限过滤、Queue + Worker |
+| 2025.10 - 2026.02 | 小红书 · 数据库部 · 关系型数据库组 | omini、SQL 评审、TiDB AST、资源预测、业务记忆 |
+| 2025.07 - 2025.09 | 上海东联智通 | ERP/OA AI 助手、Tool Registry、RBAC / ABAC、动态 Few-shot |
+
+</details>
+
+<details>
+<summary>我的 AI Coding 方法</summary>
+
 
 ```text
 先定义边界       -> 输入、输出、失败状态、不可变约束
@@ -113,6 +120,8 @@ mAP `91.61%` · Rank-1 `94.40%` · 特征提取约 `35 ms`
 ```
 
 我会把模型输出落到类型、测试、日志和文档中，让“会写代码”变成“能交付、能维护”。
+
+</details>
 
 ## 公开工程快照
 
