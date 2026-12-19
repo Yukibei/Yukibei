@@ -24,29 +24,6 @@ jobs:
       - name: Check out profile repository
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
 
-      - name: Create statistics card directory
-        run: mkdir -p assets/profile-stats
-
-      - name: Generate GitHub statistics card
-        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe
-        with:
-          card: stats
-          options: username=Yukibei&show_icons=true&hide_rank=true&theme=transparent&hide_border=true
-          path: assets/profile-stats/stats.svg
-          core_version: 2.1.3
-          fail_on_error: true
-          token: ${{ secrets.GH_PROFILE_READ_TOKEN }}
-
-      - name: Generate language card
-        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe
-        with:
-          card: top-langs
-          options: username=Yukibei&layout=compact&langs_count=6&theme=transparent&hide_border=true
-          path: assets/profile-stats/top-langs.svg
-          core_version: 2.1.3
-          fail_on_error: true
-          token: ${{ secrets.GH_PROFILE_READ_TOKEN }}
-
       - name: Generate 3D contribution image
         uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39
         env:
@@ -61,7 +38,6 @@ jobs:
         with:
           name: profile-visuals
           path: |
-            assets/profile-stats
             profile-3d-contrib
           retention-days: 1
 
@@ -81,13 +57,13 @@ jobs:
 
       - name: Commit generated profile assets
         run: |
-          if [[ -z "$(git status --porcelain -- assets/profile-stats profile-3d-contrib)" ]]; then
+          if [[ -z "$(git status --porcelain -- profile-3d-contrib)" ]]; then
             echo "Profile visuals are already current."
             exit 0
           fi
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- assets/profile-stats/stats.svg assets/profile-stats/top-langs.svg profile-3d-contrib/profile-gitblock.svg
+          git add -- profile-3d-contrib/profile-gitblock.svg
           git commit -m "chore: refresh profile statistics and 3D contributions"
           git push
