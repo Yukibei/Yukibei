@@ -41,6 +41,7 @@ jobs:
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A -- assets/github-snake.gif assets/github-snake-dark.gif assets/github-snake.svg
+          git add -- assets/github-snake.gif assets/github-snake-dark.gif
+          git rm -f --ignore-unmatch -- assets/github-snake.svg
           git commit -m "chore: refresh contribution snake"
           git push
