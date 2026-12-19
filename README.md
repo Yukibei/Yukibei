@@ -89,6 +89,15 @@
   </picture>
 </p>
 
+<p align="center">
+  <img src="./assets/profile-stats/stats.svg" alt="GitHub 账号统计" width="49%">
+  <img src="./assets/profile-stats/top-langs.svg" alt="主要编程语言分布" width="49%">
+</p>
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-gitblock.svg" alt="GitHub 年度贡献 3D 视图" width="100%">
+</p>
+
 <details>
   <summary>我的 AI Coding 方法</summary>
 
