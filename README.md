@@ -1,7 +1,7 @@
 # 李怡霖 · Yilin Li
 
 <p align="center">
-  <img src="./assets/yukibei-hero.png" alt="Yukibei 的漫画风电脑头角色与工程主题横幅" width="100%">
+  <img src="./assets/yukibei-hero.jpg" alt="Yukibei 的漫画风电脑头角色与工程主题横幅" width="100%">
 </p>
 
 **AI Agent Engineer · Full-Stack Developer**
@@ -30,24 +30,24 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Yukibei/reflexlearn"><img src="./assets/reflexlearn.png" alt="ReflexLearn 学习系统首页" width="100%"></a>
+  <a href="https://github.com/Yukibei/reflexlearn"><img src="./assets/reflexlearn.jpg" alt="ReflexLearn 学习系统首页" width="100%"></a>
       <strong><a href="https://github.com/Yukibei/reflexlearn">ReflexLearn</a></strong><br>
       自我反思的多智能体学习系统。Gate、Critic、Debate/Judge 与 Planner 构成规划和反馈闭环。
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Yukibei/HoopPupil"><img src="./assets/hooppupil.png" alt="Hoop Pupil 篮球分析工作台" width="100%"></a>
+      <a href="https://github.com/Yukibei/HoopPupil"><img src="./assets/hooppupil.jpg" alt="Hoop Pupil 篮球分析工作台" width="100%"></a>
       <strong><a href="https://github.com/Yukibei/HoopPupil">Hoop Pupil</a></strong><br>
       篮球视频理解与球员 ReID 平台。球员识别评测 mAP <code>91.61%</code>，Rank-1 <code>94.40%</code>。
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Yukibei/DocPilot"><img src="./assets/docpilot.png" alt="DocPilot 智能文档工作台" width="100%"></a>
+      <a href="https://github.com/Yukibei/DocPilot"><img src="./assets/docpilot.jpg" alt="DocPilot 智能文档工作台" width="100%"></a>
       <strong><a href="https://github.com/Yukibei/DocPilot">DocPilot</a></strong><br>
       面向工程资料与投标交付的文档工作台，串联解析、知识检索、内容生成和交付流程。
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Yukibei/model-gateway"><img src="./assets/model-gateway.png" alt="Model Gateway 模型访问与路由控制台" width="100%"></a>
+      <a href="https://github.com/Yukibei/model-gateway"><img src="./assets/model-gateway.jpg" alt="Model Gateway 模型访问与路由控制台" width="100%"></a>
       <strong><a href="https://github.com/Yukibei/model-gateway">Model Gateway</a></strong><br>
       个人 AI 基础设施，统一管理模型访问、API Routing、用量和上游服务切换。
     </td>
@@ -56,29 +56,37 @@
 
 **其他工程** · [MedSlide Agent](https://github.com/Yukibei/medslide-agent) 医疗质量改进与 PPTX 生成 · [Parse CAD](https://github.com/Yukibei/parse-cad) CAD 图纸解析和工程数据导出
 
-## 工程关注点
+## 🧠 工程关注点
 
-<table>
-  <tr><td><strong>Agent 系统</strong></td><td>多智能体协作、工具调用边界、状态持久化、失败恢复与可观测性</td></tr>
-  <tr><td><strong>检索与知识</strong></td><td>BM25、Dense Retrieval、RRF、Cross-Encoder 与证据组织</td></tr>
-  <tr><td><strong>全栈交付</strong></td><td>Python、FastAPI、Java、Spring Boot、React、Next.js、TypeScript、Docker</td></tr>
-  <tr><td><strong>视觉理解</strong></td><td>视频分析、目标跟踪、球员重识别与工程图纸解析</td></tr>
+<table align="center">
+  <tr><td align="center"><strong>🤖 Agent 系统</strong></td><td>多智能体协作 · 工具调用边界 · 状态持久化 · 失败恢复与可观测性</td></tr>
+  <tr><td align="center"><strong>🔎 检索与知识</strong></td><td>BM25 · Dense Retrieval · RRF · Cross-Encoder · 证据组织</td></tr>
+  <tr><td align="center"><strong>⚙️ 全栈交付</strong></td><td>Python · FastAPI · Java · Spring Boot · React · Next.js · TypeScript · Docker</td></tr>
+  <tr><td align="center"><strong>👁️ 视觉理解</strong></td><td>视频分析 · 目标跟踪 · 球员重识别 · 工程图纸解析</td></tr>
 </table>
 
-## 开源贡献
+## 🌱 开源贡献
 
-| 项目 | 工程问题 | 状态 |
-| --- | --- | --- |
-| [LiteLLM #40377](https://github.com/BerriAI/litellm/pull/40377) | Bridged Chat 中保留加密 reasoning 的部署亲和性 | 进行中 |
-| [SQLFluff #8464](https://github.com/sqlfluff/sqlfluff/pull/8464) | 保留 Python 模板变量中的 dotted conversion | 已合并 |
-| [Celery #10594](https://github.com/celery/celery/pull/10594) | 修复 Canvas 签名深拷贝时选项隔离 | 已合并 |
-| [APScheduler #1138](https://github.com/agronholm/apscheduler/pull/1138) | 修复夏令时跳变后日历间隔日期 | 已合并 |
-| [Open Code Review #1179](https://github.com/alibaba/open-code-review/pull/1179) | 支持并校验 `timeout_sec` 配置 | 已合并 |
+<table align="center">
+  <thead>
+    <tr><th align="center">项目</th><th align="center">工程问题</th><th align="center">状态</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><a href="https://github.com/BerriAI/litellm/pull/40377">LiteLLM #40377</a></td><td>Bridged Chat 中保留加密 reasoning 的部署亲和性</td><td>🟠 进行中</td></tr>
+    <tr><td><a href="https://github.com/sqlfluff/sqlfluff/pull/8464">SQLFluff #8464</a></td><td>保留 Python 模板变量中的 dotted conversion</td><td>🟢 已合并</td></tr>
+    <tr><td><a href="https://github.com/celery/celery/pull/10594">Celery #10594</a></td><td>修复 Canvas 签名深拷贝时选项隔离</td><td>🟢 已合并</td></tr>
+    <tr><td><a href="https://github.com/agronholm/apscheduler/pull/1138">APScheduler #1138</a></td><td>修复夏令时跳变后日历间隔日期</td><td>🟢 已合并</td></tr>
+    <tr><td><a href="https://github.com/alibaba/open-code-review/pull/1179">Open Code Review #1179</a></td><td>支持并校验 <code>timeout_sec</code> 配置</td><td>🟢 已合并</td></tr>
+  </tbody>
+</table>
 
 ## GitHub 活动
 
 <p align="center">
-  <img src="./assets/github-snake.svg" alt="GitHub 贡献活动蛇形动画，采用高对比度薄荷绿与暖橙配色" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-snake-dark.gif">
+    <img src="./assets/github-snake.gif" alt="GitHub 贡献活动贪吃蛇动画" width="100%">
+  </picture>
 </p>
 
 <details>
