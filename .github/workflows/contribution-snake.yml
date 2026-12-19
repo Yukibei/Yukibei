@@ -27,17 +27,20 @@ jobs:
         with:
           github_user_name: Yukibei
           outputs: |
-            assets/github-snake.svg?color_snake=%232F8F78&color_dots=%23EBEDF0,%23F7D6C5,%23F2AC84,%23E87D50,%23C94A2F
+            assets/github-snake.gif?color_snake=%232F8F78&color_dots=%23EBEDF0,%23F7D6C5,%23F2AC84,%23E87D50,%23C94A2F&color_background=%23ffffff
+            assets/github-snake-dark.gif?color_snake=%2339D5A3&color_dots=%23161b22,%233f2a24,%238d4b31,%23d97a43,%23f5b35f&color_background=%230d1117
 
       - name: Publish updated animation
         run: |
-          if [[ -z "$(git status --porcelain -- assets/github-snake.svg)" ]]; then
+          rm -f assets/github-snake.svg
+
+          if [[ -z "$(git status --porcelain -- assets/github-snake.gif assets/github-snake-dark.gif assets/github-snake.svg)" ]]; then
             echo "Contribution animation is already current."
             exit 0
           fi
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- assets/github-snake.svg
+          git add -A -- assets/github-snake.gif assets/github-snake-dark.gif assets/github-snake.svg
           git commit -m "chore: refresh contribution snake"
           git push
